@@ -429,6 +429,9 @@ footer.site-foot :focus-visible{outline-color:#fff}
 .kind-lab .print-head .t{color:var(--lab-d)}
 .kind-lab .px-steps a[aria-current]{box-shadow:inset 3px 0 0 var(--lab)}
 .kind-lab .rule{background:var(--lab)}
+.hero-why{max-width:46rem;margin:-.4rem auto 1.6rem;font-size:1.02rem;line-height:1.55;color:var(--text-secondary)}
+.hero-why strong{color:var(--navy)}
+.hero-why a{color:var(--gold);font-weight:700;white-space:nowrap}
 
 /* ============================================================
    Fillable workbook and lab pages: rail, sheets, fields, print view.
@@ -540,3 +543,4 @@ li textarea.fld{margin:.35rem 0 .6rem}
   .sheet h2,.sheet h3,.sheet h4{break-after:avoid}
   a{color:inherit;text-decoration:none}
 }
+@media screen and (min-width:701px){.tw.fill td textarea.fld{min-width:13rem}}
